@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Module 1 Introductory Notes (Demo)",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/lecture-notes.md",
+      "description": "Demonstration material: a short overview of lexical analysis."
+    },
+    {
+      "title": "Assignment 1 (Demo)",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material: practice questions on lexical analysis."
+    },
+    {
+      "title": "Simple Tokenizer in C (Demo)",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/tokenizer.c",
+      "description": "Demonstration material: a small tokenizer for arithmetic expressions."
+    }
+  ]
+}

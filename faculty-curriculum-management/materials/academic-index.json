@@ -1,0 +1,13 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s6-c306",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S6",
+      "subjectName": "Compiler Design",
+      "subjectCode": "C306",
+      "path": "materials/2026-2027/CSE/S6/compiler-design/"
+    }
+  ]
+}

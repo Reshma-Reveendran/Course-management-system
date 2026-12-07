@@ -1,0 +1,16 @@
+{
+  "subjectName": "Compiler Design",
+  "subjectCode": "C306",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S6",
+  "scheme": "",
+  "description": "",
+  "modules": [
+    { "id": "module-01", "name": "Lexical Analyser" },
+    { "id": "module-02", "name": "Syntax Analyser" },
+    { "id": "module-03", "name": "Semantic Analyser" },
+    { "id": "module-04", "name": "Code optimization" },
+    { "id": "module-05", "name": "Backend" }
+  ]
+}
